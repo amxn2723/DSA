@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="136" viewBox="0 0 640 136" role="img" aria-label="Language Distribution (Implementations)">
+  <title>Language Distribution (Implementations)</title>
+  <desc>Stored implementation counts grouped by programming language.</desc>
+  <rect x="0" y="0" width="640" height="136" rx="10" fill="#0d1017" stroke="#1e2636" stroke-width="1"/>
+  <text x="20" y="30" fill="#f3f4f6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600">Language Distribution (Implementations)</text>
+  <text x="20" y="70" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">cpp</text>
+  <rect x="210" y="59" width="340" height="14" rx="4" fill="#141923"/>
+  <rect x="210" y="59" width="340" height="14" rx="4" fill="#DA7B93"/>
+  <text x="562" y="70" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (50%)</text>
+  <text x="20" y="100" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">python</text>
+  <rect x="210" y="89" width="340" height="14" rx="4" fill="#141923"/>
+  <rect x="210" y="89" width="340" height="14" rx="4" fill="#DA7B93"/>
+  <text x="562" y="100" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 (50%)</text>
+</svg>
