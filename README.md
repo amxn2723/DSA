@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/HarshitS)
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 5 |
-| Implementations stored | 5 |
+| Problems archived | 6 |
+| Implementations stored | 6 |
 | Platforms | 1 |
 | Languages | 2 |
 
@@ -17,9 +17,9 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/HarshitS)
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 1 | 20% |
-| Medium | 2 | 40% |
-| Hard | 2 | 40% |
+| Easy | 1 | 16.7% |
+| Medium | 3 | 50% |
+| Hard | 2 | 33.3% |
 | Unknown | 0 | 0% |
 
 ## Statistics
@@ -32,27 +32,28 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/HarshitS)
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Arrays | 2 | 40% |
-| Strings | 2 | 40% |
-| Uncategorized | 1 | 20% |
+| Arrays | 2 | 33.3% |
+| Strings | 2 | 33.3% |
+| Uncategorized | 2 | 33.3% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 4 | 80% |
-| `python` | 1 | 20% |
+| `cpp` | 5 | 83.3% |
+| `python` | 1 | 16.7% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 5 |
+| LeetCode | 6 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [319. Bulb Switcher](./LeetCode/General/0319-bulb-switcher/solution.cpp) | Uncategorized | Medium | `cpp` | 2026-12-24 |
 | LeetCode | [2262. Total Appeal of A String](./LeetCode/Strings/2262-total-appeal-of-a-string/solution.cpp) | Strings | Hard | `cpp` | 2026-12-23 |
 | LeetCode | [3545. Minimum Deletions for At Most K Distinct Characters](./LeetCode/General/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.cpp) | Uncategorized | Easy | `cpp` | 2026-12-22 |
 | LeetCode | [2060. Check if an Original String Exists Given Two Encoded Strings](./LeetCode/Strings/2060-check-if-an-original-string-exists-given-two-encoded-strings/solution.cpp) | Strings | Hard | `cpp` | 2026-12-21 |
@@ -66,6 +67,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/HarshitS)
 
 ---
 
-Last updated: 2026-12-23 (UTC)
+Last updated: 2026-12-24 (UTC)
 
 <!-- dsasync:portfolio-root -->
