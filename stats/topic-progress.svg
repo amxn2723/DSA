@@ -5,14 +5,14 @@
   <text x="20" y="30" fill="#f3f4f6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600">Topic Distribution (Unique Problems)</text>
   <text x="20" y="70" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Arrays</text>
   <rect x="210" y="59" width="340" height="14" rx="4" fill="#141923"/>
-  <rect x="210" y="59" width="340" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="70" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 (33.3%)</text>
+  <rect x="210" y="59" width="227" height="14" rx="4" fill="#5ca7a8"/>
+  <text x="562" y="70" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 (28.6%)</text>
   <text x="20" y="100" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Strings</text>
   <rect x="210" y="89" width="340" height="14" rx="4" fill="#141923"/>
-  <rect x="210" y="89" width="340" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="100" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 (33.3%)</text>
+  <rect x="210" y="89" width="227" height="14" rx="4" fill="#5ca7a8"/>
+  <text x="562" y="100" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 (28.6%)</text>
   <text x="20" y="130" fill="#d1d5db" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Uncategorized</text>
   <rect x="210" y="119" width="340" height="14" rx="4" fill="#141923"/>
   <rect x="210" y="119" width="340" height="14" rx="4" fill="#5ca7a8"/>
-  <text x="562" y="130" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 (33.3%)</text>
+  <text x="562" y="130" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">3 (42.9%)</text>
 </svg>

@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/HarshitS)
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 6 |
-| Implementations stored | 6 |
+| Problems archived | 7 |
+| Implementations stored | 7 |
 | Platforms | 1 |
 | Languages | 2 |
 
@@ -17,9 +17,9 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/HarshitS)
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 1 | 16.7% |
-| Medium | 3 | 50% |
-| Hard | 2 | 33.3% |
+| Easy | 2 | 28.6% |
+| Medium | 3 | 42.9% |
+| Hard | 2 | 28.6% |
 | Unknown | 0 | 0% |
 
 ## Statistics
@@ -32,27 +32,28 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/HarshitS)
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Arrays | 2 | 33.3% |
-| Strings | 2 | 33.3% |
-| Uncategorized | 2 | 33.3% |
+| Arrays | 2 | 28.6% |
+| Strings | 2 | 28.6% |
+| Uncategorized | 3 | 42.9% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 5 | 83.3% |
-| `python` | 1 | 16.7% |
+| `cpp` | 6 | 85.7% |
+| `python` | 1 | 14.3% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 6 |
+| LeetCode | 7 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [3842. Toggle Light Bulbs](./LeetCode/General/3842-toggle-light-bulbs/solution.cpp) | Uncategorized | Easy | `cpp` | 2026-12-26 |
 | LeetCode | [319. Bulb Switcher](./LeetCode/General/0319-bulb-switcher/solution.cpp) | Uncategorized | Medium | `cpp` | 2026-12-24 |
 | LeetCode | [2262. Total Appeal of A String](./LeetCode/Strings/2262-total-appeal-of-a-string/solution.cpp) | Strings | Hard | `cpp` | 2026-12-23 |
 | LeetCode | [3545. Minimum Deletions for At Most K Distinct Characters](./LeetCode/General/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.cpp) | Uncategorized | Easy | `cpp` | 2026-12-22 |
@@ -67,6 +68,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/HarshitS)
 
 ---
 
-Last updated: 2026-12-24 (UTC)
+Last updated: 2026-12-26 (UTC)
 
 <!-- dsasync:portfolio-root -->
